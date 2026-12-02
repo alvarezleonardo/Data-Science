@@ -42,3 +42,7 @@ CLAUDE.md
 # Paginas web guardadas (playgrounds interactivos, con su carpeta _files)
 *Playground.html
 *Playground_files/
+
+# Base y datos del caso subtes (509 MB y ~17 GB, fuera del limite de GitHub)
+09-desafio-profesional-etapa-4/entrega-subtes/datasets/
+*.db

@@ -6,7 +6,7 @@
 
 Este módulo corresponde a la **Etapa 1 (Exploración Visual de los Datos)** y la **Etapa 2 (Limpieza y Transformación de Datos)** del Desafío Profesional: elección de un caso de negocio, EDA y limpieza/transformación de los datos.
 
-El desarrollo de las 4 etapas del desafío vive en el repositorio privado **[Data-Science-Desafio-Profesional](https://github.com/alvarezleonardo/Data-Science-Desafio-Profesional)**. Guía histórica de esta etapa: **[APUNTES.md](APUNTES.md)** · repaso global: [../manual/09-referencia-tecnica.md](../manual/09-referencia-tecnica.md#desafíos-profesionales).
+**Resolución:** [notebook 1 — Exploración visual](../09-desafio-profesional-etapa-4/entrega-subtes/notebooks/01-exploracion-visual-de-los-datos.ipynb) y [notebook 2 — Limpieza y transformación](../09-desafio-profesional-etapa-4/entrega-subtes/notebooks/02-limpieza-y-transformacion.ipynb), dentro de la [entrega final del caso Subtes de Buenos Aires](../09-desafio-profesional-etapa-4/entrega-subtes/). Guía histórica de esta etapa: **[APUNTES.md](APUNTES.md)** · repaso global: [../manual/09-referencia-tecnica.md](../manual/09-referencia-tecnica.md#desafíos-profesionales).
 
 ## Contenido
 
