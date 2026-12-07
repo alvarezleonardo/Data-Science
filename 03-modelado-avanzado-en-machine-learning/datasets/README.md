@@ -13,4 +13,4 @@ Datasets usados en los ejercicios de modelado avanzado (regresión).
 | `housing.csv` | Precios de viviendas (California) | `median_house_value` | Regresión |
 | `movie-classification.csv` | Datos de películas | `Collection` | Regresión |
 
-> Datasets livianos versionados directamente. Los pesados (`*.zip` > 100 MB) no se versionan: ver [`scripts/descargar-datos.sh`](../../scripts/descargar-datos.sh).
+> Datasets livianos versionados directamente. Los pesados (`*.zip` > 100 MB) no se versionan.

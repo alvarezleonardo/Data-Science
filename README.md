@@ -97,7 +97,7 @@ pip install -r requirements.txt
 
 Recomendado: **un único `.venv` en la raíz** del repo para todos los módulos (en vez de uno por ejercicio). La versión de Python sugerida está en [`.python-version`](.python-version).
 
-Datasets pesados: ver [`scripts/descargar-datos.sh`](scripts/descargar-datos.sh).
+Los datos del proyecto final no se versionan por su tamaño; cómo obtenerlos y reproducir el análisis está explicado en la sección [Cómo reproducirlo](09-desafio-profesional-etapa-4/entrega-subtes/README.md#cómo-reproducirlo) del README del proyecto.
 
 ## Convenciones
 
@@ -111,4 +111,8 @@ Nueve módulos, 164 clases, un manual de 67 capítulos y un proyecto integrador 
 Empezó con una regresión lineal y terminó con un autoencoder que mide cuánto cambió una ciudad.
 Lo que más me llevo es una pregunta antes de cada modelo: **qué decisión va a ayudar a tomar**.
 
-Si te sirve algo de este material, usalo. Y si querés charlar sobre datos, escribime.
+Si te sirve algo de este material, usalo. Y si querés charlar sobre datos, escribime por [LinkedIn](https://www.linkedin.com/in/licleonardo).
+
+## Autoría y licencia
+
+El manual (`manual/`), las resoluciones de los ejercicios y el proyecto final son trabajo propio y están bajo la licencia MIT de este repositorio. Las diapositivas, consignas, PDF y notebooks de "recurso descargable" son material del curso de Digital House: pertenecen a sus autores y no están cubiertos por esa licencia.
